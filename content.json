@@ -1,17 +1,16 @@
 {
-  "_comment": "SINGLE-PAGE LANDER. Everything a client edits lives here. build.js is never touched. The `focus` field documents which copy angle this lander uses; the orchestrator seeds copy from it. Swap the bracketed/placeholder values per client.",
-  "focus": "pt-didnt-work",
+  "focus": "running",
   "meta": {
-    "description": "Tried physical therapy before and it didn't work? Our expert sports PTs in Charleston help active adults get back to what they love — pain-free. Claim your $97 eval.",
+    "description": "Running through knee, IT band, shin, or Achilles pain in Denver? Our running-specialist PTs find the real cause with gait analysis and get you back to pain-free miles. Claim your $97 eval.",
     "domain": "YOUR-CLIENT-DOMAIN.com"
   },
   "brand": {
-    "name": "Made 2 Move Physical Therapy",
-    "logoText": "MADE 2 MOVE",
+    "name": "Summit Sports Physical Therapy",
+    "logoText": "SUMMIT SPORTS PT",
     "logoImage": "",
-    "city": "Charleston, SC",
-    "phone": "(843) 555-0100",
-    "email": "hello@YOUR-CLIENT-DOMAIN.com",
+    "city": "Denver, CO",
+    "phone": "(303) 555-0100",
+    "email": "owner@summitsportspt.com",
     "primaryCta": "CLAIM YOUR $97 EVAL NOW",
     "headerCta": "Claim Your $97 Eval",
     "primaryCtaUrl": "#book",
@@ -20,95 +19,135 @@
       "detail": "A 90-minute one-on-one assessment with a Doctor of Physical Therapy — normally $250."
     },
     "colors": {
-      "primary": "#13294B",
-      "primaryDark": "#0C1B33",
+      "primary": "#2E7D5B",
+      "primaryDark": "#1B4D38",
       "ink": "#16181D",
       "muted": "#5B6470",
       "bg": "#FFFFFF",
-      "soft": "#F2F5FA",
+      "soft": "#F2F7F5",
       "line": "#E4E8EF"
     }
   },
   "nav": [
-    { "label": "Why Choose Us", "url": "#why-us" },
-    { "label": "How It Works", "url": "#how-it-works" },
-    { "label": "Reviews", "url": "#reviews" }
+    {
+      "label": "Why Choose Us",
+      "url": "#why-us"
+    },
+    {
+      "label": "How It Works",
+      "url": "#how-it-works"
+    },
+    {
+      "label": "Reviews",
+      "url": "#reviews"
+    }
   ],
   "footer": {
-    "locations": ["123 Main Street, Charleston, SC 29401"],
-    "hours": ["Monday–Friday: 7:00am–7:00pm", "Saturday: By Appointment"],
+    "locations": [
+      "Denver, CO"
+    ],
+    "hours": [
+      "Monday–Friday: 7:00am–7:00pm"
+    ],
     "links": [
-      { "label": "Why Choose Us", "url": "#why-us" },
-      { "label": "How It Works", "url": "#how-it-works" },
-      { "label": "Reviews", "url": "#reviews" },
-      { "label": "Privacy Policy", "url": "#" }
+      {
+        "label": "Why Choose Us",
+        "url": "#why-us"
+      },
+      {
+        "label": "How It Works",
+        "url": "#how-it-works"
+      },
+      {
+        "label": "Reviews",
+        "url": "#reviews"
+      },
+      {
+        "label": "Privacy Policy",
+        "url": "#"
+      }
     ]
   },
   "pages": {
     "index": {
-      "title": "Made 2 Move Physical Therapy — PT That Actually Works | Charleston, SC",
-      "description": "Tried PT before and it didn't work? Our expert sports PTs in Charleston help active adults get back to what they love — pain-free. Claim your $97 eval.",
+      "title": "Summit Sports Physical Therapy — Run Pain-Free Again | Denver, CO",
+      "description": "Sidelined by runner's knee, IT band, shins, or Achilles pain in Denver? Our running-specialist PTs use gait analysis and a smart return-to-run plan to get you back to your miles. Claim your $97 eval.",
       "blocks": [
         {
           "type": "hero",
-          "eyebrow": "Charleston, SC · For active adults who've tried PT before",
-          "headline": "Let our team of expert sports PTs show you that PT WORKS",
-          "subhead": "Get back to doing what you love — pain-free. If physical therapy let you down before, it's because it wasn't built for an active body like yours.",
+          "eyebrow": "Denver, CO · For runners who refuse to stop running",
+          "headline": "Get back to pain-free miles — and the goals you're chasing",
+          "subhead": "Runner's knee, IT band, shin splints, Achilles, plantar fasciitis — we find why it keeps coming back and build the plan that gets you running again, without fear of re-injury.",
           "cta": "CLAIM YOUR $97 EVAL NOW",
           "image": "assets/hero.jpg"
         },
         {
           "type": "checklist",
           "soft": true,
-          "headline": "Tried PT before and nothing really changed?",
-          "body": "You're not broken, and you're not out of options. If any of this sounds familiar, you're exactly who we built this for:",
+          "headline": "Stuck in the rest-run-reinjure cycle?",
+          "body": "You don't have to choose between running and being healthy. If any of this sounds like you, you're exactly who we built this for:",
           "items": [
-            "The pain came back the moment you got active again",
-            "You got a sheet of generic exercises and a hot pack",
-            "Nobody ever found the real reason you were hurting",
-            "You're starting to believe you just have to live with it"
+            "The pain returns the moment you ramp your mileage back up",
+            "You've been told to just rest, ice, and stop running",
+            "Nobody ever looked at how you actually run",
+            "A race is on the calendar and you're afraid you won't make the start line"
           ]
         },
         {
           "type": "ctaBand",
-          "headline": "If any of that sounds like you, we can help.",
-          "body": "There's a reason it didn't work last time — and a clear path to fixing it.",
+          "headline": "If that sounds like you, we can help.",
+          "body": "There's a reason the pain keeps coming back — and a clear path to running through it.",
           "cta": "CLAIM YOUR $97 EVAL"
         },
         {
-          "type": "testimonials",
-          "headline": "Don't take our word for it",
-          "items": [
-            { "name": "Van K.", "rating": 5, "quote": "Without Made 2 Move, I would have completely given up on running. They found what three other clinics missed." },
-            { "name": "Addisen S.", "rating": 5, "quote": "I was in enough hip pain that a run was no fun at all. So glad I made the call — I'm back to training pain-free." },
-            { "name": "Ashley R.", "rating": 5, "quote": "After years of being told to just rest, they actually fixed the root cause. I wish I'd come here first." }
-          ]
-        },
-        {
           "type": "cards",
-          "headline": "Don't let an old injury derail your goals",
+          "headline": "Every week you wait costs you miles",
           "items": [
-            { "icon": "⚠️", "title": "Afraid of making it worse", "body": "You've stopped doing what you love because every flare-up feels like a setback you can't afford." },
-            { "icon": "🔁", "title": "Pain that keeps coming back", "body": "Rest helps for a week, then it returns the moment you get active again. The cycle never ends." },
-            { "icon": "📉", "title": "Losing ground every month", "body": "The longer it drags on, the more strength, fitness, and confidence you give up. Waiting costs you." }
+            {
+              "icon": "⚠️",
+              "title": "Afraid every run sets you back",
+              "body": "You hold back on pace and distance because each flare-up feels like another two weeks lost."
+            },
+            {
+              "icon": "🔁",
+              "title": "Pain that always comes back",
+              "body": "Rest quiets it for a week, then it returns the moment you build mileage again. The cycle never ends."
+            },
+            {
+              "icon": "📉",
+              "title": "Watching your fitness slip away",
+              "body": "The longer you're sidelined, the more endurance, speed, and base you lose — and the harder the comeback gets."
+            }
           ]
         },
         {
           "type": "cards",
           "id": "why-us",
           "soft": true,
-          "headline": "Why Made 2 Move is different",
-          "intro": "We don't do hot packs and band-aids. We find why the last attempt failed and build a plan around the active life you actually want.",
+          "headline": "Why Summit Sports PT is different",
+          "intro": "We don't hand runners a hot pack and tell them to stop running. We analyze how you move, find the real driver of your pain, and build a return-to-run plan around your goals.",
           "items": [
-            { "icon": "🔎", "title": "Full movement assessment", "body": "A 90-minute, head-to-toe evaluation that finds the real driver of your pain — not just where it hurts." },
-            { "icon": "🎯", "title": "A plan built for your body", "body": "One-on-one care and a custom plan built around your sport, your goals, and your schedule." },
-            { "icon": "🛡️", "title": "So it doesn't come back", "body": "We rebuild the strength and mechanics that keep the pain gone for good — not just until next week." }
+            {
+              "icon": "🎥",
+              "title": "Full running gait analysis",
+              "body": "We film and break down your stride to find the mechanics that are quietly causing your pain — not just where it hurts."
+            },
+            {
+              "icon": "🎯",
+              "title": "A plan built for your goals",
+              "body": "One-on-one care and a custom plan built around your race, your weekly mileage, and your training schedule."
+            },
+            {
+              "icon": "📈",
+              "title": "A smart return-to-run progression",
+              "body": "We rebuild your strength and load you back up the right way, so the pain stays gone and you come back stronger."
+            }
           ]
         },
         {
           "type": "ctaBand",
-          "headline": "Ready to find out why it didn't work last time?",
-          "body": "Your $97 eval includes a full 90-minute one-on-one assessment with a Doctor of Physical Therapy.",
+          "headline": "Ready to find out why it keeps coming back?",
+          "body": "Your $97 eval includes a full 90-minute one-on-one assessment with a Doctor of Physical Therapy — gait analysis included.",
           "cta": "CLAIM YOUR $97 EVAL"
         },
         {
@@ -116,24 +155,41 @@
           "id": "how-it-works",
           "headline": "How it works",
           "steps": [
-            { "title": "Claim your $97 evaluation", "body": "Book your 90-minute assessment online in under a minute. No referral needed." },
-            { "title": "Get a real diagnosis & plan", "body": "We find the root cause everyone else missed and map out exactly how we'll fix it." },
-            { "title": "Get back to doing what you love", "body": "Execute the plan with a coach in your corner and return stronger — without fear of re-injury." }
+            {
+              "title": "Claim your $97 evaluation",
+              "body": "Book your 90-minute assessment online in under a minute. No referral needed."
+            },
+            {
+              "title": "Get a real diagnosis & plan",
+              "body": "We analyze your gait, find the root cause others missed, and map out exactly how we'll fix it."
+            },
+            {
+              "title": "Get back to running your goals",
+              "body": "Follow a smart return-to-run progression with a coach in your corner and hit your mileage — pain-free."
+            }
           ]
         },
         {
           "type": "testimonials",
           "id": "reviews",
           "soft": true,
-          "headline": "Charleston patients who got their lives back",
-          "_reviews_modes": "THREE WAYS TO FILL THIS: (1) leave items[] as curated cards below + set googleUrl to link out to the Google profile [default/hybrid]; (2) if the client already pays for a reviews widget, set \"widgetHtml\" to their embed code and it renders the live widget instead of the cards; (3) no reviews at all -> remove items, googleUrl, widgetHtml and the section disappears.",
-          "googleUrl": "https://search.google.com/local/reviews?placeid=YOUR_PLACE_ID",
-          "googleCta": "Read all our reviews on Google ★",
+          "headline": "Denver runners who got their miles back",
           "items": [
-            { "name": "Rachel H.", "rating": 5, "quote": "Broke my foot and thought running was over. Twelve weeks later I ran 3 miles pain-free. The team here is incredible." },
-            { "name": "Jordan P.", "rating": 5, "quote": "Knee pain I'd had for two years, gone. They adjusted the plan every week based on how I responded. Worth every penny." },
-            { "name": "Marcus T.", "rating": 5, "quote": "Other places treated the symptom. Made 2 Move found the actual problem in my hip and finally fixed it." },
-            { "name": "Dana L.", "rating": 5, "quote": "Personalized, professional, and they actually listen. I went from barely walking to back in the gym." }
+            {
+              "name": "Sarah M.",
+              "quote": "After two years of knee pain I finally run pain-free. They found what everyone else missed.",
+              "rating": 5
+            },
+            {
+              "name": "James T.",
+              "quote": "Got me back to marathon training in six weeks. Worth every penny.",
+              "rating": 5
+            },
+            {
+              "name": "Dana R.",
+              "quote": "The only place that actually fixed the root cause of my IT band issues.",
+              "rating": 5
+            }
           ]
         },
         {
@@ -147,7 +203,7 @@
           "id": "book",
           "headline": "Claim your $97 evaluation",
           "intro": "Fill out the form and we'll be in touch to lock in your 90-minute assessment. Every CTA on this page scrolls here.",
-          "html": ""
+          "html": "<!-- Client's HubSpot or GHL booking form embed goes here -->\n<div class=\"placeholder-embed\">Booking form embed</div>"
         }
       ]
     }
