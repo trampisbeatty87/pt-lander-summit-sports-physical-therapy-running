@@ -1,7 +1,7 @@
 {
   "focus": "running",
   "meta": {
-    "description": "Running through knee, IT band, shin, or Achilles pain in Denver? Our running-specialist PTs find the real cause with gait analysis and get you back to pain-free miles. Claim your $97 eval.",
+    "description": "Sidelined by runner's knee, IT band, shin splints, or Achilles pain? Summit Sports PT in Denver helps runners get back to the miles they love — pain-free. Claim your $97 eval.",
     "domain": "YOUR-CLIENT-DOMAIN.com"
   },
   "brand": {
@@ -71,26 +71,26 @@
   "pages": {
     "index": {
       "title": "Summit Sports Physical Therapy — Run Pain-Free Again | Denver, CO",
-      "description": "Sidelined by runner's knee, IT band, shins, or Achilles pain in Denver? Our running-specialist PTs use gait analysis and a smart return-to-run plan to get you back to your miles. Claim your $97 eval.",
+      "description": "Sidelined by runner's knee, IT band, shin splints, or Achilles pain? Summit Sports PT in Denver helps runners get back to the miles they love — pain-free. Claim your $97 eval.",
       "blocks": [
         {
           "type": "hero",
           "eyebrow": "Denver, CO · For runners who refuse to stop running",
-          "headline": "Get back to pain-free miles — and the goals you're chasing",
-          "subhead": "Runner's knee, IT band, shin splints, Achilles, plantar fasciitis — we find why it keeps coming back and build the plan that gets you running again, without fear of re-injury.",
+          "headline": "Get back to the miles you love — without pain or fear of re-injury",
+          "subhead": "Runner's knee, IT band, shin splints, Achilles, plantar fasciitis — we find why it keeps happening and build a smart return-to-run plan that gets you to your goal.",
           "cta": "CLAIM YOUR $97 EVAL NOW",
           "image": "assets/hero.jpg"
         },
         {
           "type": "checklist",
           "soft": true,
-          "headline": "Stuck in the rest-run-reinjure cycle?",
-          "body": "You don't have to choose between running and being healthy. If any of this sounds like you, you're exactly who we built this for:",
+          "headline": "Stuck in the same injury cycle every training block?",
+          "body": "You don't have to choose between running and hurting. If any of this sounds like you, you're exactly who we built this for:",
           "items": [
-            "The pain returns the moment you ramp your mileage back up",
+            "The pain shows up the moment you add mileage or speed",
             "You've been told to just rest, ice, and stop running",
             "Nobody ever looked at how you actually run",
-            "A race is on the calendar and you're afraid you won't make the start line"
+            "You're nervous to sign up for the next race"
           ]
         },
         {
@@ -101,22 +101,22 @@
         },
         {
           "type": "cards",
-          "headline": "Every week you wait costs you miles",
+          "headline": "What waiting on a running injury really costs",
           "items": [
             {
-              "icon": "⚠️",
-              "title": "Afraid every run sets you back",
-              "body": "You hold back on pace and distance because each flare-up feels like another two weeks lost."
+              "icon": "📉",
+              "title": "Losing your fitness",
+              "body": "Every week off the road chips away at the endurance and base you worked months to build."
             },
             {
               "icon": "🔁",
-              "title": "Pain that always comes back",
-              "body": "Rest quiets it for a week, then it returns the moment you build mileage again. The cycle never ends."
+              "title": "The same injury, again",
+              "body": "Rest calms it down, then it flares the second you ramp back up. The cycle just keeps repeating."
             },
             {
-              "icon": "📉",
-              "title": "Watching your fitness slip away",
-              "body": "The longer you're sidelined, the more endurance, speed, and base you lose — and the harder the comeback gets."
+              "icon": "🏁",
+              "title": "Watching your race slip away",
+              "body": "Training plans don't pause. The longer you wait, the harder it gets to toe the line ready."
             }
           ]
         },
@@ -125,29 +125,29 @@
           "id": "why-us",
           "soft": true,
           "headline": "Why Summit Sports PT is different",
-          "intro": "We don't hand runners a hot pack and tell them to stop running. We analyze how you move, find the real driver of your pain, and build a return-to-run plan around your goals.",
+          "intro": "We don't hand runners a hot pack and tell them to stop running. We analyze how you move and build a plan that gets you back to your mileage and your goals.",
           "items": [
             {
-              "icon": "🎥",
-              "title": "Full running gait analysis",
-              "body": "We film and break down your stride to find the mechanics that are quietly causing your pain — not just where it hurts."
+              "icon": "🏃",
+              "title": "Running gait analysis",
+              "body": "We break down your stride and mechanics to find the real driver of your pain — not just where it hurts."
             },
             {
               "icon": "🎯",
               "title": "A plan built for your goals",
-              "body": "One-on-one care and a custom plan built around your race, your weekly mileage, and your training schedule."
+              "body": "One-on-one care mapped to your race, your weekly mileage, and the way you actually train."
             },
             {
               "icon": "📈",
-              "title": "A smart return-to-run progression",
-              "body": "We rebuild your strength and load you back up the right way, so the pain stays gone and you come back stronger."
+              "title": "A smart return-to-run",
+              "body": "A progressive plan that rebuilds strength and load tolerance so the pain stays gone for good."
             }
           ]
         },
         {
           "type": "ctaBand",
           "headline": "Ready to find out why it keeps coming back?",
-          "body": "Your $97 eval includes a full 90-minute one-on-one assessment with a Doctor of Physical Therapy — gait analysis included.",
+          "body": "Your $97 eval includes a full 90-minute one-on-one assessment with a Doctor of Physical Therapy.",
           "cta": "CLAIM YOUR $97 EVAL"
         },
         {
@@ -157,15 +157,15 @@
           "steps": [
             {
               "title": "Claim your $97 evaluation",
-              "body": "Book your 90-minute assessment online in under a minute. No referral needed."
+              "body": "Book your 90-minute running assessment online in under a minute. No referral needed."
             },
             {
-              "title": "Get a real diagnosis & plan",
-              "body": "We analyze your gait, find the root cause others missed, and map out exactly how we'll fix it."
+              "title": "Get a real diagnosis & gait analysis",
+              "body": "We find the root cause everyone else missed and map out exactly how we'll fix it."
             },
             {
-              "title": "Get back to running your goals",
-              "body": "Follow a smart return-to-run progression with a coach in your corner and hit your mileage — pain-free."
+              "title": "Get back to running stronger",
+              "body": "Follow a smart return-to-run progression with a coach in your corner — and hit your goals without fear."
             }
           ]
         },
